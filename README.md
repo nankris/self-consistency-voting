@@ -1,8 +1,8 @@
-# self-consistency-voting
+# Self-consistency voting
 
-Experiment arms in this repo. Each folder has its own README, code, raw results, chart and verdict.
+Independent studies of whether sampling several answers and voting improves accuracy.
 
-- [`035-self-consistency`](035-self-consistency/) #035 Self-consistency: can 5 votes from a small local model beat one Grok call?
-- [`035r-self-consistency-4b`](035r-self-consistency-4b/) 035r: Qwen3-4B self-consistency — **STILL INCONCLUSIVE**
-- [`035r5-self-consistency-1p7b`](035r5-self-consistency-1p7b/) Experiment 035, round 5: self-consistency — **PROVEN**
-- [`035r3-self-consistency`](035r3-self-consistency/) 035r3: Does a majority vote help Qwen3-4B on GSM8K? — **PROVEN**
+- [Five votes from Qwen3-0.6B versus one Grok call](five-votes-vs-grok/)
+- [Qwen3-4B voting with thinking on and off](qwen3-4b-rerun/)
+- [Qwen3-4B majority voting on GSM8K](qwen3-4b-gsm8k/)
+- [Qwen3-1.7B voting versus greedy decoding](qwen3-1.7b-rerun/)

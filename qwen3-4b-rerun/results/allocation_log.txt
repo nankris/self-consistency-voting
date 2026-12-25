@@ -1,0 +1,9 @@
+2026-10-15 UTC, after source tools/setup.sh
+Before: balance 181.82 CU; usage rate 3.08/hr; active assignments 2.
+Command, attempted three times: colab new --gpu L4 -s qwen-thinking-voting-alloc
+Each returned exit 1:
+[colab] Allocation refused (precondition failed). This can mean too many active sessions, or a temporary usage or capacity limit for the requested runtime. Run `colab stop` to free up a session, wait and retry, or try a different accelerator.
+No GPU session was allocated. Setup execution attempt returned Session 'qwen-thinking-voting-alloc' not found.
+Cleanup: colab stop -s qwen-thinking-voting-alloc -> Session 'qwen-thinking-voting-alloc' not found.
+After: balance 181.82 CU; usage rate 3.08/hr; active assignments 2.
+Other assignments were not modified. No A100 requested: no evidence L4 cannot fit model.
